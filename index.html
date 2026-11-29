@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gowtham Srinivasan — Full-Stack Software Engineer</title>
+<meta name="description" content="Portfolio of Gowtham Srinivasan, a full-stack software engineer working across Angular, TypeScript, Node.js and AWS.">
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="pin-field" aria-hidden="true">
+  <span class="pin pin--coral" style="top:8%; left:78%;"></span>
+  <span class="pin pin--mint" style="top:22%; left:92%;"></span>
+  <span class="pin pin--gold" style="top:38%; left:84%;"></span>
+  <span class="dot" style="top:14%; left:88%;"></span>
+  <span class="dot" style="top:30%; left:72%;"></span>
+  <span class="path-line" aria-hidden="true"></span>
+</div>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav">
+  <a href="#top" class="nav__logo">GS<span class="nav__logo-dot">.</span></a>
+  <nav class="nav__links">
+    <a href="#work">Work</a>
+    <a href="#experience">Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <a class="nav__resume" href="assets/resume.pdf" target="_blank" rel="noopener">Resume</a>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="hero__text">
+      <p class="hero__kicker">Erode, Tamil Nadu, India</p>
+      <h1 class="hero__title">
+        Hey, I'm Gowtham.<br>
+        I build full&#8209;stack<br>
+        things that work.
+      </h1>
+      <p class="hero__sub">
+        Full-stack software engineer with four years of shipping enterprise apps —
+        wiring up Angular frontends, Node.js services and AWS pipelines so data
+        moves cleanly from database to dashboard.
+      </p>
+      <div class="hero__actions">
+        <a class="btn btn--coral" href="assets/resume.pdf" target="_blank" rel="noopener">Download resume</a>
+        <a class="btn btn--ghost" href="mailto:gowthamsrini0@gmail.com">Say hello</a>
+      </div>
+    </div>
+    <div class="hero__photo-wrap">
+      <img class="hero__photo" src="assets/photo.jpg" alt="Portrait of Gowtham Srinivasan">
+    </div>
+  </section>
+
+  <section class="about" id="about">
+    <div class="about__text">
+      <h2 class="section-heading">A bit about my work</h2>
+      <p>
+        I spend most of my time turning messy requirements into software people
+        actually use — survey platforms, ad dashboards, interactive maps, and
+        the occasional scraper that goes and fetches the data nobody wants to
+        copy-paste by hand. Angular and TypeScript on the front, Node.js and
+        Python on the back, AWS holding it all together.
+      </p>
+      <p>
+        I like projects with a visual payoff: a map that renders instantly, a
+        chart that updates in real time, a dashboard that makes a pile of
+        numbers make sense at a glance.
+      </p>
+    </div>
+    <ul class="stat-strip">
+      <li><span class="stat-strip__num">4</span><span class="stat-strip__label">years professional</span></li>
+      <li><span class="stat-strip__num">9.4</span><span class="stat-strip__label">MCA&nbsp;CGPA</span></li>
+      <li><span class="stat-strip__num">4</span><span class="stat-strip__label">shipped projects</span></li>
+    </ul>
+  </section>
+
+  <section class="experience" id="experience">
+    <h2 class="section-heading">Where I've worked</h2>
+    <ol class="path">
+      <li class="path__stop">
+        <div class="path__marker"></div>
+        <div class="path__card">
+          <div class="path__card-head">
+            <h3>Software Developer</h3>
+            <span class="path__dates">Oct 2022 — Present</span>
+          </div>
+          <p class="path__company">Sciera Solutions Private Limited · Chennai, TN</p>
+          <p>
+            Designing, building and maintaining enterprise applications with
+            Angular, TypeScript, Node.js, Python and AWS — REST APIs,
+            relational database design, data-driven dashboards, async
+            workflows on AWS SQS, and the day-to-day troubleshooting that
+            keeps it all running.
+          </p>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="work" id="work">
+    <h2 class="section-heading">Things I've built</h2>
+    <div class="cards">
+
+      <article class="card card--tilt-l">
+        <div class="card__chrome">
+          <span class="card__dot" style="background:#FF5D5D"></span>
+          <span class="card__dot" style="background:#FFB703"></span>
+          <span class="card__dot" style="background:#2EC4B6"></span>
+          <span class="card__chrome-title">mapserver/</span>
+        </div>
+        <div class="card__body">
+          <h3>Mapserver</h3>
+          <p>
+            Interactive map solutions built with Mapbox GL and Angular —
+            geographic data processing, vector tile creation, and
+            location-based visualizations wired into real applications.
+          </p>
+          <ul class="card__tags">
+            <li>Angular</li><li>TypeScript</li><li>Mapbox GL</li><li>AWS Lambda</li><li>Vector Tiles</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--tilt-r">
+        <div class="card__chrome">
+          <span class="card__dot" style="background:#FF5D5D"></span>
+          <span class="card__dot" style="background:#FFB703"></span>
+          <span class="card__dot" style="background:#2EC4B6"></span>
+          <span class="card__chrome-title">askone/</span>
+        </div>
+        <div class="card__body">
+          <h3>Askone</h3>
+          <p>
+            A customizable survey platform — build, publish and analyze
+            surveys with real-time preview while creating them, plus analytics
+            dashboards for visualizing responses as they come in.
+          </p>
+          <ul class="card__tags">
+            <li>Angular</li><li>Data Viz</li><li>Dashboards</li><li>RBAC</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--tilt-r">
+        <div class="card__chrome">
+          <span class="card__dot" style="background:#FF5D5D"></span>
+          <span class="card__dot" style="background:#FFB703"></span>
+          <span class="card__dot" style="background:#2EC4B6"></span>
+          <span class="card__chrome-title">aroscop/</span>
+        </div>
+        <div class="card__body">
+          <h3>Aroscop</h3>
+          <p>
+            A demand-side platform for running ad campaigns — audience
+            targeting, live performance analytics, and interactive dashboards
+            built from responsive Angular components.
+          </p>
+          <ul class="card__tags">
+            <li>Angular</li><li>API Integration</li><li>Real-Time Analytics</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--tilt-l">
+        <div class="card__chrome">
+          <span class="card__dot" style="background:#FF5D5D"></span>
+          <span class="card__dot" style="background:#FFB703"></span>
+          <span class="card__dot" style="background:#2EC4B6"></span>
+          <span class="card__chrome-title">reeds/</span>
+        </div>
+        <div class="card__body">
+          <h3>Reeds</h3>
+          <p>
+            A Python automation and web-scraping framework built on
+            SeleniumBase and Selenium WebDriver, for pulling and aggregating
+            data from dynamic websites.
+          </p>
+          <ul class="card__tags">
+            <li>Python</li><li>SeleniumBase</li><li>Browser Automation</li>
+          </ul>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <section class="skills" id="skills">
+    <h2 class="section-heading">What I work with</h2>
+    <div class="chip-groups">
+      <div class="chip-group">
+        <h3>Languages</h3>
+        <ul class="chips">
+          <li class="chip chip--coral">TypeScript</li>
+          <li class="chip chip--gold">JavaScript</li>
+          <li class="chip chip--mint">Python</li>
+          <li class="chip chip--grape">SQL</li>
+          <li class="chip chip--coral">Java (basics)</li>
+        </ul>
+      </div>
+      <div class="chip-group">
+        <h3>Frameworks &amp; libraries</h3>
+        <ul class="chips">
+          <li class="chip chip--mint">Angular</li>
+          <li class="chip chip--gold">RxJS</li>
+          <li class="chip chip--grape">Node.js</li>
+          <li class="chip chip--coral">Express.js</li>
+          <li class="chip chip--mint">Selenium</li>
+          <li class="chip chip--gold">Playwright</li>
+        </ul>
+      </div>
+      <div class="chip-group">
+        <h3>Tools &amp; platforms</h3>
+        <ul class="chips">
+          <li class="chip chip--grape">AWS Lambda</li>
+          <li class="chip chip--coral">AWS SQS</li>
+          <li class="chip chip--gold">AWS Glue</li>
+          <li class="chip chip--mint">AWS EC2</li>
+          <li class="chip chip--grape">Docker</li>
+          <li class="chip chip--coral">Git &amp; GitHub</li>
+        </ul>
+      </div>
+      <div class="chip-group">
+        <h3>Databases</h3>
+        <ul class="chips">
+          <li class="chip chip--gold">MySQL</li>
+          <li class="chip chip--mint">MongoDB</li>
+          <li class="chip chip--grape">Snowflake</li>
+          <li class="chip chip--coral">Relational Design</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="education" id="education">
+    <h2 class="section-heading">Education &amp; certifications</h2>
+    <div class="edu-grid">
+      <div class="edu-col">
+        <h3>Education</h3>
+        <div class="edu-item">
+          <p class="edu-item__title">MCA, Computer Applications</p>
+          <p class="edu-item__meta">Erode Sengunthar Engineering College · Jul 2020 – Aug 2022</p>
+          <p class="edu-item__meta">CGPA: 9.4</p>
+        </div>
+        <div class="edu-item">
+          <p class="edu-item__title">B.Sc, Computer Science</p>
+          <p class="edu-item__meta">Nandha Arts and Science College · Jun 2017 – Jun 2020</p>
+          <p class="edu-item__meta">CGPA: 7.4</p>
+        </div>
+      </div>
+      <div class="edu-col">
+        <h3>Certifications</h3>
+        <ul class="cert-list">
+          <li>Python Essentials — Cisco</li>
+          <li>Introduction to Data Science — Cisco</li>
+          <li>Building RAG Applications using MongoDB — MongoDB</li>
+          <li>Introduction to Modern AI — Cisco</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2 class="contact__title">Got something to build?</h2>
+    <p class="contact__sub">I'm open to full-time roles and freelance work — drop a line.</p>
+    <div class="contact__actions">
+      <a class="btn btn--light" href="mailto:gowthamsrini0@gmail.com">gowthamsrini0@gmail.com</a>
+      <a class="btn btn--outline" href="https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <p>Built by Gowtham Srinivasan · <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
